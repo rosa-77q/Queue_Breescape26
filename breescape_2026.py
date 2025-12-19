@@ -165,32 +165,32 @@ if check_password():
                 - 包含第三方供應商管理與內容產出控管</p>
             </div>
             """, unsafe_allow_html=True)
-with t4:
-    st.write("<br>", unsafe_allow_html=True)
-    st.markdown("### QUEUE AGENCY | 往期活動案例庫")
-    st.write("展示我們如何將品牌視覺與場景完美融合，產出高品質社交內容。")
-    
-    # 建立三列的畫廊佈局
-    g1, g2, g3 = st.columns(3)
-    
-    with g1:
-        # 替換為你實際的圖片路徑或 URL
-        st.image("https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=500", 
-                 caption="Luxury Private Dinner - NYFW 2024")
-        st.image("https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=500", 
-                 caption="Brand Installation @ Art Basel")
-
-    with g2:
-        st.image("https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?q=80&w=500", 
-                 caption="Influencer Seeding Event - LA")
-        st.image("https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=500", 
-                 caption="Bespoke Gifting Experience")
-
-    with g3:
-        st.image("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=500", 
-                 caption="Pop-up Oasis @ Coachella")
-        st.image("https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=500", 
-                 caption="Celebrity After Party")
+    with t4:
+        st.write("<br>", unsafe_allow_html=True)
+        st.markdown("### QUEUE AGENCY | 往期活動案例庫")
+        st.write("展示我們如何將品牌視覺與場景完美融合，產出高品質社交內容。")
+        
+        # 建立三列的畫廊佈局
+        g1, g2, g3 = st.columns(3)
+        
+        with g1:
+            # 替換為你實際的圖片路徑或 URL
+            st.image("https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=500", 
+                     caption="Luxury Private Dinner - NYFW 2024")
+            st.image("https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=500", 
+                     caption="Brand Installation @ Art Basel")
+        
+        with g2:
+            st.image("https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?q=80&w=500", 
+                     caption="Influencer Seeding Event - LA")
+            st.image("https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=500", 
+                     caption="Bespoke Gifting Experience")
+        
+        with g3:
+            st.image("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=500", 
+                     caption="Pop-up Oasis @ Coachella")
+            st.image("https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=500", 
+                     caption="Celebrity After Party")
 
     # --- 5. 水印與腳註 ---
     if os.path.exists("Queue Logo.png"):
