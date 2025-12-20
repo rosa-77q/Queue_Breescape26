@@ -139,7 +139,7 @@ if check_password():
     # 分類展示 Tab
     t1, t2, t3, t4 = st.tabs(["Proposed Concepts", "Operational Timeline", "Service Framework", "Past Cases Gallery"])
 
-with t1:
+    with t1:
         st.write("<br>", unsafe_allow_html=True)
         # 完全對齊 T3 的灰色卡片風格
         st.markdown("""
