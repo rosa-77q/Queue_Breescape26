@@ -245,7 +245,7 @@ if check_password():
                 </div>
             </div>
             """, unsafe_allow_html=True)
-with t2:
+    with t2:
         st.write("<br>", unsafe_allow_html=True)
         
         # 定义样式变量
@@ -327,7 +327,7 @@ with t2:
         注：以上为建议性节奏，用于帮助品牌更从容地安排出现与内容积累，并非固定执行计划。
         </p>
         """, unsafe_allow_html=True)
-with t3:
+    with t3:
         st.write("<br>", unsafe_allow_html=True)
         
         # 定义 T3 专用样式变量
@@ -390,7 +390,7 @@ with t3:
             </div>
         </div>
         """, unsafe_allow_html=True)
-with t4:
+    with t4:
         st.write("<br>", unsafe_allow_html=True)
         
         # 1. Gallery 专属 CSS 样式
